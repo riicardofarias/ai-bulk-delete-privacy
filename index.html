@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade — AI Bulk Delete</title>
+  <meta name="description" content="Política de privacidade da extensão AI Bulk Delete para ChatGPT, Gemini e Claude.">
+  <style>
+    :root {
+      --indigo: #6366f1;
+      --violet: #a855f7;
+      --ink: #1e1b2e;
+      --muted: #5b5670;
+      --card: #ffffff;
+      --bg: #f5f3ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 0 20px 80px;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--indigo), var(--violet));
+      margin: 0 -20px 0;
+      padding: 56px 20px 64px;
+      text-align: center;
+      color: #fff;
+    }
+    .badge {
+      width: 72px; height: 72px;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.15);
+      display: inline-flex; align-items: center; justify-content: center;
+      margin-bottom: 18px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+    }
+    .badge svg { width: 38px; height: 38px; }
+    .hero h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.01em; }
+    .hero p { opacity: 0.92; margin-top: 8px; font-size: 15px; }
+    main {
+      max-width: 720px;
+      margin: -36px auto 0;
+      background: var(--card);
+      border-radius: 18px;
+      padding: 40px 44px;
+      box-shadow: 0 20px 50px rgba(49,46,129,0.12);
+    }
+    .updated { color: var(--muted); font-size: 13px; margin-bottom: 28px; }
+    h2 {
+      font-size: 20px; font-weight: 700; margin: 34px 0 12px;
+      padding-bottom: 8px; border-bottom: 2px solid #eee6ff;
+    }
+    h2:first-of-type { margin-top: 0; }
+    h3 { font-size: 16px; margin: 22px 0 8px; }
+    p { margin: 10px 0; color: #36324a; }
+    strong { color: var(--ink); }
+    ul { margin: 12px 0 12px 22px; }
+    li { margin: 8px 0; color: #36324a; }
+    .lead {
+      background: #f3f0ff;
+      border-left: 4px solid var(--indigo);
+      padding: 14px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    a { color: var(--indigo); }
+    .divider { height: 1px; background: #eee6ff; margin: 40px 0; }
+    .lang-tag {
+      display: inline-block;
+      font-size: 12px; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--violet);
+      margin-bottom: 4px;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 40px; }
+    code { background: #f0ecff; padding: 1px 6px; border-radius: 5px; font-size: 0.92em; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="badge">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="3 6 5 6 21 6"/>
+        <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/>
+        <path d="M10 11v6M14 11v6"/>
+        <path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/>
+      </svg>
+    </div>
+    <h1>Política de Privacidade</h1>
+    <p>AI Bulk Delete — ChatGPT, Gemini &amp; Claude</p>
+  </div>
+
+  <main>
+    <p class="updated">Última atualização: 8 de junho de 2026</p>
+
+    <span class="lang-tag">Português</span>
+    <p>A extensão <strong>AI Bulk Delete</strong> foi criada para ajudar você a selecionar e remover ou arquivar várias conversas de uma vez no ChatGPT, Gemini e Claude.</p>
+    <p class="lead">Nós não coletamos, armazenamos nem transmitimos seus dados.</p>
+    <ul>
+      <li><strong>Funcionamento local:</strong> toda a operação acontece no seu próprio navegador. A extensão insere caixas de seleção na lista de conversas e executa a remoção/arquivamento chamando as APIs do próprio site que você já está usando, com a sua sessão autenticada.</li>
+      <li><strong>Nenhum servidor:</strong> a extensão não possui servidor próprio. Nenhuma informação é enviada ao desenvolvedor ou a terceiros.</li>
+      <li><strong>Dados de sessão:</strong> para executar as ações, a extensão lê o token de sessão do próprio site apenas em memória e somente para chamar a API daquele site. Esse token nunca é gravado nem enviado para fora do navegador.</li>
+      <li><strong>Armazenamento local:</strong> a única coisa que a extensão guarda é a sua preferência de ativar/desativar a extensão em cada serviço, usando <code>chrome.storage.local</code>. Essa preferência fica apenas no seu dispositivo.</li>
+      <li><strong>Sem rastreamento:</strong> não há analytics, cookies de rastreamento ou identificadores.</li>
+    </ul>
+
+    <h3>Permissões</h3>
+    <ul>
+      <li><code>storage</code> — salva localmente se a extensão está ligada/desligada em cada serviço.</li>
+      <li>Acesso a chatgpt.com, chat.openai.com, gemini.google.com e claude.ai — necessário para inserir as caixas de seleção e executar as ações nesses sites.</li>
+    </ul>
+
+    <h3>Contato</h3>
+    <p>Dúvidas sobre privacidade: <a href="mailto:riicardofarias@gmail.com">riicardofarias@gmail.com</a></p>
+
+    <div class="divider"></div>
+
+    <span class="lang-tag">English</span>
+    <p>The <strong>AI Bulk Delete</strong> extension helps you select and delete or archive multiple conversations at once on ChatGPT, Gemini and Claude.</p>
+    <p class="lead">We do not collect, store or transmit your data.</p>
+    <ul>
+      <li><strong>Local only:</strong> everything runs in your own browser. The extension injects checkboxes into the conversation list and performs deletion/archiving by calling the website's own API, using your existing authenticated session.</li>
+      <li><strong>No servers:</strong> the extension has no backend. No information is sent to the developer or any third party.</li>
+      <li><strong>Session data:</strong> to perform actions, the extension reads the website's own session token in memory only, solely to call that site's API. This token is never stored or sent anywhere.</li>
+      <li><strong>Local storage:</strong> the only thing the extension saves is your on/off preference per service, via <code>chrome.storage.local</code>, stored only on your device.</li>
+      <li><strong>No tracking:</strong> no analytics, tracking cookies or identifiers.</li>
+    </ul>
+
+    <h3>Permissions</h3>
+    <ul>
+      <li><code>storage</code> — locally saves whether the extension is enabled per service.</li>
+      <li>Access to chatgpt.com, chat.openai.com, gemini.google.com and claude.ai — required to inject checkboxes and perform actions on those sites.</li>
+    </ul>
+
+    <h3>Contact</h3>
+    <p>Privacy questions: <a href="mailto:riicardofarias@gmail.com">riicardofarias@gmail.com</a></p>
+
+    <footer>© 2026 AI Bulk Delete</footer>
+  </main>
+</body>
+</html>
